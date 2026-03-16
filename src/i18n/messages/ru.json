@@ -1,0 +1,70 @@
+{
+  "common": {
+    "shopNow": "В магазин",
+    "readMore": "Подробнее",
+    "newCollection": "Новая коллекция",
+    "aboutBrand": "О бренде",
+    "categories": "Категории",
+    "products": "Товары",
+    "home": "Главная",
+    "loading": "Загрузка..."
+  },
+  "nav": {
+    "home": "Главная",
+    "catalog": "Каталог",
+    "about": "О нас"
+  },
+  "catalog": {
+    "title": "Каталог",
+    "allProducts": "Все товары",
+    "noProducts": "Товары не найдены",
+    "filters": "Фильтры",
+    "subcategories": "Подкатегории",
+    "backToAll": "Все категории",
+    "size": "Размер",
+    "addToCart": "В корзину",
+    "description": "Описание",
+    "availableSizes": "Доступные размеры",
+    "relatedProducts": "Вам также понравится"
+  },
+  "cart": {
+    "title": "Корзина",
+    "empty": "Корзина пуста",
+    "continueShopping": "Продолжить покупки",
+    "checkout": "Оформить заказ",
+    "total": "Итого",
+    "remove": "Удалить",
+    "added": "Добавлено в корзину",
+    "quantity": "Кол-во",
+    "size": "Размер"
+  },
+  "wishlist": {
+    "title": "Избранное",
+    "empty": "Список избранного пуст",
+    "added": "Добавлено в избранное",
+    "removed": "Удалено из избранного",
+    "loginRequired": "Войдите, чтобы добавить в избранное"
+  },
+  "checkout": {
+    "title": "Оформление заказа",
+    "customerName": "ФИО",
+    "customerPhone": "Номер телефона",
+    "customerCity": "Город",
+    "customerBranch": "Отделение Новой Почты",
+    "paymentMethod": "Способ оплаты",
+    "cashOnDelivery": "Наложенный платёж",
+    "cardOnline": "Оплата картой онлайн",
+    "noCallConfirm": "Всё верно, звонить не нужно",
+    "saveAddress": "Сохранить данные для следующих заказов",
+    "placeOrder": "Оформить заказ",
+    "orderSuccess": "Заказ успешно оформлен!",
+    "orderNumber": "Номер заказа",
+    "backToShop": "Вернуться в магазин",
+    "orderItems": "Товары в заказе",
+    "fillAllFields": "Заполните все обязательные поля"
+  },
+  "footer": {
+    "rights": "Все права защищены",
+    "contact": "Связаться с нами"
+  }
+}

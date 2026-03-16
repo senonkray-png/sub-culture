@@ -1,0 +1,70 @@
+{
+  "common": {
+    "shopNow": "Shop Now",
+    "readMore": "Read More",
+    "newCollection": "New Collection",
+    "aboutBrand": "About Brand",
+    "categories": "Categories",
+    "products": "Products",
+    "home": "Home",
+    "loading": "Loading..."
+  },
+  "nav": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "about": "About"
+  },
+  "catalog": {
+    "title": "Catalog",
+    "allProducts": "All Products",
+    "noProducts": "No products found",
+    "filters": "Filters",
+    "subcategories": "Subcategories",
+    "backToAll": "Back to all categories",
+    "size": "Size",
+    "addToCart": "Add to Cart",
+    "description": "Description",
+    "availableSizes": "Available Sizes",
+    "relatedProducts": "You may also like"
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your cart is empty",
+    "continueShopping": "Continue Shopping",
+    "checkout": "Checkout",
+    "total": "Total",
+    "remove": "Remove",
+    "added": "Added to cart",
+    "quantity": "Qty",
+    "size": "Size"
+  },
+  "wishlist": {
+    "title": "Wishlist",
+    "empty": "Your wishlist is empty",
+    "added": "Added to wishlist",
+    "removed": "Removed from wishlist",
+    "loginRequired": "Log in to add to wishlist"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "customerName": "Full name",
+    "customerPhone": "Phone number",
+    "customerCity": "City",
+    "customerBranch": "Nova Poshta branch",
+    "paymentMethod": "Payment method",
+    "cashOnDelivery": "Cash on delivery",
+    "cardOnline": "Card online",
+    "noCallConfirm": "Everything is correct, no need to call",
+    "saveAddress": "Save data for future orders",
+    "placeOrder": "Place Order",
+    "orderSuccess": "Order placed successfully!",
+    "orderNumber": "Order number",
+    "backToShop": "Back to shop",
+    "orderItems": "Order items",
+    "fillAllFields": "Please fill in all required fields"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "contact": "Contact Us"
+  }
+}

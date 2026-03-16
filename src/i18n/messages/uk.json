@@ -1,0 +1,70 @@
+{
+  "common": {
+    "shopNow": "До магазину",
+    "readMore": "Детальніше",
+    "newCollection": "Нова колекція",
+    "aboutBrand": "Про бренд",
+    "categories": "Категорії",
+    "products": "Товари",
+    "home": "Головна",
+    "loading": "Завантаження..."
+  },
+  "nav": {
+    "home": "Головна",
+    "catalog": "Каталог",
+    "about": "Про нас"
+  },
+  "catalog": {
+    "title": "Каталог",
+    "allProducts": "Усі товари",
+    "noProducts": "Товари не знайдено",
+    "filters": "Фільтри",
+    "subcategories": "Підкатегорії",
+    "backToAll": "Усі категорії",
+    "size": "Розмір",
+    "addToCart": "До кошика",
+    "description": "Опис",
+    "availableSizes": "Доступні розміри",
+    "relatedProducts": "Вам також сподобається"
+  },
+  "cart": {
+    "title": "Кошик",
+    "empty": "Кошик порожній",
+    "continueShopping": "Продовжити покупки",
+    "checkout": "Оформити замовлення",
+    "total": "Разом",
+    "remove": "Видалити",
+    "added": "Додано до кошика",
+    "quantity": "К-ть",
+    "size": "Розмір"
+  },
+  "wishlist": {
+    "title": "Обране",
+    "empty": "Список обраного порожній",
+    "added": "Додано до обраного",
+    "removed": "Видалено з обраного",
+    "loginRequired": "Увійдіть, щоб додати до обраного"
+  },
+  "checkout": {
+    "title": "Оформлення замовлення",
+    "customerName": "ПІБ",
+    "customerPhone": "Номер телефону",
+    "customerCity": "Місто",
+    "customerBranch": "Відділення Нової Пошти",
+    "paymentMethod": "Спосіб оплати",
+    "cashOnDelivery": "Накладений платіж",
+    "cardOnline": "Оплата карткою онлайн",
+    "noCallConfirm": "Все вірно, дзвонити не потрібно",
+    "saveAddress": "Зберегти дані для наступних замовлень",
+    "placeOrder": "Оформити замовлення",
+    "orderSuccess": "Замовлення успішно оформлено!",
+    "orderNumber": "Номер замовлення",
+    "backToShop": "Повернутися до магазину",
+    "orderItems": "Товари у замовленні",
+    "fillAllFields": "Заповніть усі обов'язкові поля"
+  },
+  "footer": {
+    "rights": "Усі права захищені",
+    "contact": "Зв'язатися з нами"
+  }
+}
